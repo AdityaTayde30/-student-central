@@ -1,0 +1,190 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+header {
+    background: #123b70;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+nav {
+    background: #0f2747;
+    padding: 16px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px 15px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+.container {
+    background: white;
+    max-width: 1100px;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #00000012;
+}
+
+.container h2 {
+    color: #123b70;
+    margin-bottom: 20px;
+}
+
+.container h3 {
+    margin-top: 20px;
+    margin-bottom: 12px;
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.card {
+    background: #eaf2ff;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.card h2 {
+    color: #2563eb;
+    margin-top: 15px;
+    font-size: 30px;
+}
+
+label {
+    display: block;
+    margin: 12px 0 6px;
+    font-weight: bold;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid #60a5fa;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 11px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px 3px;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+.edit-btn {
+    background: #e69b17;
+}
+
+.delete-btn {
+    background: #dc2626;
+}
+
+.secondary {
+    background: #64748b;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th,
+td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background: #123b70;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f1f5f9;
+}
+
+.table-box {
+    overflow-x: auto;
+}
+
+footer {
+    background: #0f2747;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin-top: 8px;
+}
+
+@media (max-width: 800px) {
+    .dashboard {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+
+    nav a {
+        margin: 7px;
+    }
+
+    .container {
+        margin: 12px;
+        padding: 15px;
+    }
+}
